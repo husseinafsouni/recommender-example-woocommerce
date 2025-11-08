@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+env/
+venv/
+.ipynb_checkpoints/
+
+# Data & models
+data/
+models/
+*.h5
+*.pt
+
+# Jupyter
+*.ipynb_checkpoints
+
+# OS
+.DS_Store

@@ -1,0 +1,9 @@
+pymysql
+sqlalchemy
+pandas
+lightfm
+scikit-surprise
+scikit-learn
+hazm
+scipy=1.10.1
+
